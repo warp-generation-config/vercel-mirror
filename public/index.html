@@ -377,7 +377,28 @@
 		<span class="toggle-label">Aether</span>
 		</label>
 
-			<div style="margin-left: 10px; margin-top: 30px;">
+<div id="aether-subscription-controls" style="display: none;">
+    <button type="button" id="add-aether-subscription">
+        Добавить подписку
+    </button>
+    <div id="aether-subscription-list"></div>
+</div>
+
+<div id="aether-subscription-modal" class="modal">
+    <div class="modal-content aether-subscription-modal-content">
+        <span id="close-aether-subscription-modal" class="close">&times;</span>
+        <h3>Вставьте подписку</h3>
+        <textarea
+            id="aether-subscription-url"
+            placeholder="Серверы из этой подписки будут в секции Aether"
+        ></textarea>
+        <button type="button" id="confirm-aether-subscription">
+            Добавить
+        </button>
+    </div>
+</div>
+
+			<div style="margin-left: 10px">
 			<span>MTU =</span>
 			<textarea id="mtu" class="jc" rows="1" maxlength="4" type="number" placeholder="1280" style="margin: 0; position: relative; top: 2px; max-width: 30px;"></textarea></div>
 			
